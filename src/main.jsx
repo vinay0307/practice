@@ -7,6 +7,7 @@ import UseEffect from './UseEffect'
 import Fetch from './Fetch'
 import MultipleReturn from './MultipleReturn'
 //import App from './App.jsx'
+import A from './A'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -14,6 +15,7 @@ createRoot(document.getElementById('root')).render(
  {/* <Form/> */}
  {/* <UseEffect/> */}
  {/* <Fetch/> */}
- <MultipleReturn/>
+ {/* <MultipleReturn/> */}
+ <A/>
   </StrictMode>,
 )
